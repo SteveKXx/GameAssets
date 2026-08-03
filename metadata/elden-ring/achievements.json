@@ -1,0 +1,433 @@
+{
+  "game": "elden-ring",
+  "category": "achievements",
+  "total": 42,
+  "summary": {
+    "platinum": 1,
+    "gold": 3,
+    "silver": 14,
+    "bronze": 24
+  },
+  "items": [
+    {
+      "id": "er-ach-01",
+      "order": 1,
+      "name": "Elden Ring",
+      "description": "Obtain all trophies",
+      "image": "images/elden-ring/achievements/01.png",
+      "type": "collection",
+      "rarity": "platinum",
+      "hidden": false
+    },
+    {
+      "id": "er-ach-02",
+      "order": 2,
+      "name": "Elden Lord",
+      "description": "Achieve the \"Elden Lord\" ending",
+      "image": "images/elden-ring/achievements/02.png",
+      "type": "ending",
+      "rarity": "gold",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-03",
+      "order": 3,
+      "name": "Age of the Stars",
+      "description": "Achieve the \"Age of the Stars\" ending",
+      "image": "images/elden-ring/achievements/03.png",
+      "type": "ending",
+      "rarity": "gold",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-04",
+      "order": 4,
+      "name": "Lord of Frenzied Flame",
+      "description": "Achieve the \"Lord of Frenzied Flame\" ending",
+      "image": "images/elden-ring/achievements/04.png",
+      "type": "ending",
+      "rarity": "gold",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-05",
+      "order": 5,
+      "name": "Shardbearer Godrick",
+      "description": "Defeat Shardbearer Godrick",
+      "image": "images/elden-ring/achievements/05.png",
+      "type": "boss",
+      "rarity": "silver",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-06",
+      "order": 6,
+      "name": "Shardbearer Radahn",
+      "description": "Defeat Shardbearer Radahn",
+      "image": "images/elden-ring/achievements/06.png",
+      "type": "boss",
+      "rarity": "silver",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-07",
+      "order": 7,
+      "name": "Shardbearer Morgott",
+      "description": "Defeat Shardbearer Morgott",
+      "image": "images/elden-ring/achievements/07.png",
+      "type": "boss",
+      "rarity": "silver",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-08",
+      "order": 8,
+      "name": "Shardbearer Rykard",
+      "description": "Defeat Shardbearer Rykard",
+      "image": "images/elden-ring/achievements/08.png",
+      "type": "boss",
+      "rarity": "silver",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-09",
+      "order": 9,
+      "name": "Shardbearer Malenia",
+      "description": "Defeat Shardbearer Malenia",
+      "image": "images/elden-ring/achievements/09.png",
+      "type": "boss",
+      "rarity": "silver",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-10",
+      "order": 10,
+      "name": "Shardbearer Mohg",
+      "description": "Defeat Shardbearer Mohg",
+      "image": "images/elden-ring/achievements/10.png",
+      "type": "boss",
+      "rarity": "silver",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-11",
+      "order": 11,
+      "name": "Maliketh the Black Blade",
+      "description": "Defeat Maliketh the Black Blade",
+      "image": "images/elden-ring/achievements/11.png",
+      "type": "boss",
+      "rarity": "silver",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-12",
+      "order": 12,
+      "name": "Hoarah Loux the Warrior",
+      "description": "Defeat Hoarah Loux the Warrior",
+      "image": "images/elden-ring/achievements/12.png",
+      "type": "boss",
+      "rarity": "silver",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-13",
+      "order": 13,
+      "name": "Dragonlord Placidusax",
+      "description": "Defeat Dragonlord Placidusax",
+      "image": "images/elden-ring/achievements/13.png",
+      "type": "boss",
+      "rarity": "silver",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-14",
+      "order": 14,
+      "name": "God-Slaying Armament",
+      "description": "Upgrade any armament to its highest stage",
+      "image": "images/elden-ring/achievements/14.png",
+      "type": "progression",
+      "rarity": "silver",
+      "hidden": false
+    },
+    {
+      "id": "er-ach-15",
+      "order": 15,
+      "name": "Legendary Armaments",
+      "description": "Acquire all nine legendary weapons",
+      "image": "images/elden-ring/achievements/15.png",
+      "type": "collection",
+      "rarity": "silver",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-16",
+      "order": 16,
+      "name": "Legendary Ashen Remains",
+      "description": "Acquire all six legendary ashen remains",
+      "image": "images/elden-ring/achievements/16.png",
+      "type": "collection",
+      "rarity": "silver",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-17",
+      "order": 17,
+      "name": "Legendary Sorceries and Incantations",
+      "description": "Acquire all seven legendary sorceries and incantations",
+      "image": "images/elden-ring/achievements/17.png",
+      "type": "collection",
+      "rarity": "silver",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-18",
+      "order": 18,
+      "name": "Legendary Talismans",
+      "description": "Acquire all eight legendary talismans",
+      "image": "images/elden-ring/achievements/18.png",
+      "type": "collection",
+      "rarity": "silver",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-19",
+      "order": 19,
+      "name": "Rennala, Queen of the Full Moon",
+      "description": "Defeat Rennala, Queen of the Full Moon",
+      "image": "images/elden-ring/achievements/19.png",
+      "type": "boss",
+      "rarity": "bronze",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-20",
+      "order": 20,
+      "name": "Lichdragon Fortissax",
+      "description": "Defeat Lichdragon Fortissax",
+      "image": "images/elden-ring/achievements/20.png",
+      "type": "boss",
+      "rarity": "bronze",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-21",
+      "order": 21,
+      "name": "Godskin Duo",
+      "description": "Defeat the Godskin Duo",
+      "image": "images/elden-ring/achievements/21.png",
+      "type": "boss",
+      "rarity": "bronze",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-22",
+      "order": 22,
+      "name": "Fire Giant",
+      "description": "Defeat the Fire Giant",
+      "image": "images/elden-ring/achievements/22.png",
+      "type": "boss",
+      "rarity": "bronze",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-23",
+      "order": 23,
+      "name": "Dragonkin Soldier of Nokstella",
+      "description": "Defeat Dragonkin Soldier of Nokstella",
+      "image": "images/elden-ring/achievements/23.png",
+      "type": "boss",
+      "rarity": "bronze",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-24",
+      "order": 24,
+      "name": "Regal Ancestor Spirit",
+      "description": "Defeat Regal Ancestor Spirit",
+      "image": "images/elden-ring/achievements/24.png",
+      "type": "boss",
+      "rarity": "bronze",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-25",
+      "order": 25,
+      "name": "Valiant Gargoyles",
+      "description": "Defeat Valiant Gargoyles",
+      "image": "images/elden-ring/achievements/25.png",
+      "type": "boss",
+      "rarity": "bronze",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-26",
+      "order": 26,
+      "name": "Margit, the Fell Omen",
+      "description": "Defeat Margit, the Fell Omen",
+      "image": "images/elden-ring/achievements/26.png",
+      "type": "boss",
+      "rarity": "bronze",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-27",
+      "order": 27,
+      "name": "Red Wolf of Radagon",
+      "description": "Defeat the Red Wolf of Radagon",
+      "image": "images/elden-ring/achievements/27.png",
+      "type": "boss",
+      "rarity": "bronze",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-28",
+      "order": 28,
+      "name": "Godskin Noble",
+      "description": "Defeat Godskin Noble",
+      "image": "images/elden-ring/achievements/28.png",
+      "type": "boss",
+      "rarity": "bronze",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-29",
+      "order": 29,
+      "name": "Magma Wyrm Makar",
+      "description": "Defeat Magma Wyrm Makar",
+      "image": "images/elden-ring/achievements/29.png",
+      "type": "boss",
+      "rarity": "bronze",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-30",
+      "order": 30,
+      "name": "Godfrey the First Lord",
+      "description": "Defeat Godfrey the First Lord",
+      "image": "images/elden-ring/achievements/30.png",
+      "type": "boss",
+      "rarity": "bronze",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-31",
+      "order": 31,
+      "name": "Mohg, the Omen",
+      "description": "Defeat Mohg, the Omen",
+      "image": "images/elden-ring/achievements/31.png",
+      "type": "boss",
+      "rarity": "bronze",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-32",
+      "order": 32,
+      "name": "Mimic Tear",
+      "description": "Defeat the Mimic Tear",
+      "image": "images/elden-ring/achievements/32.png",
+      "type": "boss",
+      "rarity": "bronze",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-33",
+      "order": 33,
+      "name": "Loretta, Knight of the Haligtree",
+      "description": "Defeat Loretta, Knight of the Haligtree",
+      "image": "images/elden-ring/achievements/33.png",
+      "type": "boss",
+      "rarity": "bronze",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-34",
+      "order": 34,
+      "name": "Astel, Naturalborn of the Void",
+      "description": "Defeat Astel, Naturalborn of the Void",
+      "image": "images/elden-ring/achievements/34.png",
+      "type": "boss",
+      "rarity": "bronze",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-35",
+      "order": 35,
+      "name": "Leonine Misbegotten",
+      "description": "Defeat Leonine Misbegotten",
+      "image": "images/elden-ring/achievements/35.png",
+      "type": "boss",
+      "rarity": "bronze",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-36",
+      "order": 36,
+      "name": "Royal Knight Loretta",
+      "description": "Defeat Royal Knight Loretta",
+      "image": "images/elden-ring/achievements/36.png",
+      "type": "boss",
+      "rarity": "bronze",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-37",
+      "order": 37,
+      "name": "Elemer of the Briar",
+      "description": "Defeat Elemer of the Briar",
+      "image": "images/elden-ring/achievements/37.png",
+      "type": "boss",
+      "rarity": "bronze",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-38",
+      "order": 38,
+      "name": "Ancestor Spirit",
+      "description": "Defeat Ancestor Spirit",
+      "image": "images/elden-ring/achievements/38.png",
+      "type": "boss",
+      "rarity": "bronze",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-39",
+      "order": 39,
+      "name": "Commander Niall",
+      "description": "Defeat Commander Niall",
+      "image": "images/elden-ring/achievements/39.png",
+      "type": "boss",
+      "rarity": "bronze",
+      "hidden": true
+    },
+    {
+      "id": "er-ach-40",
+      "order": 40,
+      "name": "Roundtable Hold",
+      "description": "Arrive at Roundtable Hold",
+      "image": "images/elden-ring/achievements/40.png",
+      "type": "story",
+      "rarity": "bronze",
+      "hidden": false
+    },
+    {
+      "id": "er-ach-41",
+      "order": 41,
+      "name": "Great Rune",
+      "description": "Restore the power of a Great Rune",
+      "image": "images/elden-ring/achievements/41.png",
+      "type": "story",
+      "rarity": "bronze",
+      "hidden": false
+    },
+    {
+      "id": "er-ach-42",
+      "order": 42,
+      "name": "Erdtree Aflame",
+      "description": "Use kindling to set the Erdtree Aflame",
+      "image": "images/elden-ring/achievements/42.png",
+      "type": "story",
+      "rarity": "bronze",
+      "hidden": true
+    }
+  ]
+}
