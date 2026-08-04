@@ -1,0 +1,1251 @@
+{
+  "game": "elden-ring",
+  "category": "talismans",
+  "total": 155,
+  "summary": {
+    "base_game": 116,
+    "shadow_of_the_erdtree": 39
+  },
+  "items": [
+    {
+      "id": "er-tal-001",
+      "order": 1,
+      "name": "Crimson Amber Medallion",
+      "description": "Increases max HP by 6%",
+      "image": "images/elden-ring/talismans/001.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-002",
+      "order": 2,
+      "name": "Crimson Amber Medallion +1",
+      "description": "Increases max HP by 7%",
+      "image": "images/elden-ring/talismans/002.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-003",
+      "order": 3,
+      "name": "Crimson Amber Medallion +2",
+      "description": "Increases max HP by 8%",
+      "image": "images/elden-ring/talismans/003.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-004",
+      "order": 4,
+      "name": "Crimson Seed Talisman",
+      "description": "Improves HP recovered from the Flask of Crimson Tears by 20%",
+      "image": "images/elden-ring/talismans/004.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-005",
+      "order": 5,
+      "name": "Blessed Dew Talisman",
+      "description": "Slowly regenerates 2 HP per second",
+      "image": "images/elden-ring/talismans/005.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-006",
+      "order": 6,
+      "name": "Cerulean Amber Medallion",
+      "description": "Increases max FP by 7%",
+      "image": "images/elden-ring/talismans/006.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-007",
+      "order": 7,
+      "name": "Cerulean Amber Medallion +1",
+      "description": "Increases max FP by 9%",
+      "image": "images/elden-ring/talismans/007.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-008",
+      "order": 8,
+      "name": "Cerulean Amber Medallion +2",
+      "description": "Increases max FP by 11%",
+      "image": "images/elden-ring/talismans/008.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-009",
+      "order": 9,
+      "name": "Cerulean Seed Talisman",
+      "description": "Improves FP recovered from the Flask of Cerulean Tears by 20%",
+      "image": "images/elden-ring/talismans/009.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-010",
+      "order": 10,
+      "name": "Viridian Amber Medallion",
+      "description": "Increases max stamina by 11%",
+      "image": "images/elden-ring/talismans/010.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-011",
+      "order": 11,
+      "name": "Viridian Amber Medallion +1",
+      "description": "Increases max stamina by 13%",
+      "image": "images/elden-ring/talismans/011.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-012",
+      "order": 12,
+      "name": "Viridian Amber Medallion +2",
+      "description": "Increases max stamina by 15%",
+      "image": "images/elden-ring/talismans/012.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-013",
+      "order": 13,
+      "name": "Green Turtle Talisman",
+      "description": "Speeds up stamina regeneration by about 17.7%",
+      "image": "images/elden-ring/talismans/013.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-014",
+      "order": 14,
+      "name": "Arsenal Charm",
+      "description": "Increases max equip load by 15%",
+      "image": "images/elden-ring/talismans/014.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-015",
+      "order": 15,
+      "name": "Arsenal Charm +1",
+      "description": "Increases max equip load by 17%",
+      "image": "images/elden-ring/talismans/015.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-016",
+      "order": 16,
+      "name": "Great-Jar's Arsenal",
+      "description": "Substantially increases max equip load by 19%",
+      "image": "images/elden-ring/talismans/016.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-017",
+      "order": 17,
+      "name": "Erdtree's Favor",
+      "description": "Raises max HP (3%), stamina (7%), and equip load (5%)",
+      "image": "images/elden-ring/talismans/017.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-018",
+      "order": 18,
+      "name": "Erdtree's Favor +1",
+      "description": "Raises max HP (3.5%), stamina (8.5%), and equip load (6.5%)",
+      "image": "images/elden-ring/talismans/018.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-019",
+      "order": 19,
+      "name": "Erdtree's Favor +2",
+      "description": "Raises max HP (4%), stamina (10%), and equip load (8%)",
+      "image": "images/elden-ring/talismans/019.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-020",
+      "order": 20,
+      "name": "Radagon's Scarseal",
+      "description": "Raises Vigor, Endurance, Strength, and Dexterity by 3, but increases damage taken by 10%",
+      "image": "images/elden-ring/talismans/020.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-021",
+      "order": 21,
+      "name": "Radagon's Soreseal",
+      "description": "Sharply raises Vigor, Endurance, Strength, and Dexterity by 5, but increases damage taken by 15%",
+      "image": "images/elden-ring/talismans/021.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-022",
+      "order": 22,
+      "name": "Marika's Scarseal",
+      "description": "Raises Mind, Intelligence, Faith, and Arcane by 3, but increases damage taken by 10%",
+      "image": "images/elden-ring/talismans/022.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-023",
+      "order": 23,
+      "name": "Marika's Soreseal",
+      "description": "Sharply raises Mind, Intelligence, Faith, and Arcane by 5, but increases damage taken by 15%",
+      "image": "images/elden-ring/talismans/023.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-024",
+      "order": 24,
+      "name": "Starscourge Heirloom",
+      "description": "Raises Strength by 5",
+      "image": "images/elden-ring/talismans/024.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-025",
+      "order": 25,
+      "name": "Prosthesis-Wearer Heirloom",
+      "description": "Raises Dexterity by 5",
+      "image": "images/elden-ring/talismans/025.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-026",
+      "order": 26,
+      "name": "Stargazer Heirloom",
+      "description": "Raises Intelligence by 5",
+      "image": "images/elden-ring/talismans/026.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-027",
+      "order": 27,
+      "name": "Two Fingers Heirloom",
+      "description": "Raises Faith by 5",
+      "image": "images/elden-ring/talismans/027.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-028",
+      "order": 28,
+      "name": "Dragoncrest Shield Talisman",
+      "description": "Improves physical damage negation by 10%",
+      "image": "images/elden-ring/talismans/028.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-029",
+      "order": 29,
+      "name": "Dragoncrest Shield Talisman +1",
+      "description": "Improves physical damage negation by 13%",
+      "image": "images/elden-ring/talismans/029.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-030",
+      "order": 30,
+      "name": "Dragoncrest Shield Talisman +2",
+      "description": "Improves physical damage negation by 17%",
+      "image": "images/elden-ring/talismans/030.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-031",
+      "order": 31,
+      "name": "Dragoncrest Greatshield Talisman",
+      "description": "Improves physical damage negation by 20%",
+      "image": "images/elden-ring/talismans/031.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-032",
+      "order": 32,
+      "name": "Spelldrake Talisman",
+      "description": "Improves magic damage negation by 13%",
+      "image": "images/elden-ring/talismans/032.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-033",
+      "order": 33,
+      "name": "Spelldrake Talisman +1",
+      "description": "Improves magic damage negation by 17%",
+      "image": "images/elden-ring/talismans/033.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-034",
+      "order": 34,
+      "name": "Spelldrake Talisman +2",
+      "description": "Improves magic damage negation by 20%",
+      "image": "images/elden-ring/talismans/034.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-035",
+      "order": 35,
+      "name": "Flamedrake Talisman",
+      "description": "Improves fire damage negation by 13%",
+      "image": "images/elden-ring/talismans/035.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-036",
+      "order": 36,
+      "name": "Flamedrake Talisman +1",
+      "description": "Improves fire damage negation by 17%",
+      "image": "images/elden-ring/talismans/036.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-037",
+      "order": 37,
+      "name": "Flamedrake Talisman +2",
+      "description": "Improves fire damage negation by 20%",
+      "image": "images/elden-ring/talismans/037.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-038",
+      "order": 38,
+      "name": "Boltdrake Talisman",
+      "description": "Improves lightning damage negation by 13%",
+      "image": "images/elden-ring/talismans/038.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-039",
+      "order": 39,
+      "name": "Boltdrake Talisman +1",
+      "description": "Improves lightning damage negation by 17%",
+      "image": "images/elden-ring/talismans/039.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-040",
+      "order": 40,
+      "name": "Boltdrake Talisman +2",
+      "description": "Improves lightning damage negation by 20%",
+      "image": "images/elden-ring/talismans/040.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-041",
+      "order": 41,
+      "name": "Haligdrake Talisman",
+      "description": "Improves holy damage negation by 13%",
+      "image": "images/elden-ring/talismans/041.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-042",
+      "order": 42,
+      "name": "Haligdrake Talisman +1",
+      "description": "Improves holy damage negation by 17%",
+      "image": "images/elden-ring/talismans/042.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-043",
+      "order": 43,
+      "name": "Haligdrake Talisman +2",
+      "description": "Improves holy damage negation by 20%",
+      "image": "images/elden-ring/talismans/043.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-044",
+      "order": 44,
+      "name": "Pearldrake Talisman",
+      "description": "Improves negation of all elemental damage types by 5%",
+      "image": "images/elden-ring/talismans/044.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-045",
+      "order": 45,
+      "name": "Pearldrake Talisman +1",
+      "description": "Improves negation of all elemental damage types by 7%",
+      "image": "images/elden-ring/talismans/045.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-046",
+      "order": 46,
+      "name": "Pearldrake Talisman +2",
+      "description": "Improves negation of all elemental damage types by 9%",
+      "image": "images/elden-ring/talismans/046.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-047",
+      "order": 47,
+      "name": "Immunizing Horn Charm",
+      "description": "Raises Immunity by 90",
+      "image": "images/elden-ring/talismans/047.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-048",
+      "order": 48,
+      "name": "Immunizing Horn Charm +1",
+      "description": "Raises Immunity by 140",
+      "image": "images/elden-ring/talismans/048.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-049",
+      "order": 49,
+      "name": "Stalwart Horn Charm",
+      "description": "Sharply raises Robustness by 90",
+      "image": "images/elden-ring/talismans/049.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-050",
+      "order": 50,
+      "name": "Stalwart Horn Charm +1",
+      "description": "Sharply raises Robustness by 140",
+      "image": "images/elden-ring/talismans/050.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-051",
+      "order": 51,
+      "name": "Clarifying Horn Charm",
+      "description": "Raises Focus by 140",
+      "image": "images/elden-ring/talismans/051.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-052",
+      "order": 52,
+      "name": "Clarifying Horn Charm +1",
+      "description": "Raises Focus by 190",
+      "image": "images/elden-ring/talismans/052.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-053",
+      "order": 53,
+      "name": "Mottled Necklace",
+      "description": "Raises Immunity, Robustness, and Focus by 40",
+      "image": "images/elden-ring/talismans/053.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-054",
+      "order": 54,
+      "name": "Mottled Necklace +1",
+      "description": "Raises Immunity, Robustness, and Focus by 60",
+      "image": "images/elden-ring/talismans/054.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-055",
+      "order": 55,
+      "name": "Prince of Death's Pustule",
+      "description": "Raises Vitality by 90",
+      "image": "images/elden-ring/talismans/055.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-056",
+      "order": 56,
+      "name": "Prince of Death's Cyst",
+      "description": "Sharply raises Vitality by 140",
+      "image": "images/elden-ring/talismans/056.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-057",
+      "order": 57,
+      "name": "Dagger Talisman",
+      "description": "Boosts critical hit damage by 17%",
+      "image": "images/elden-ring/talismans/057.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-058",
+      "order": 58,
+      "name": "Curved Sword Talisman",
+      "description": "Boosts guard counterattacks by 20%",
+      "image": "images/elden-ring/talismans/058.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-059",
+      "order": 59,
+      "name": "Twinblade Talisman",
+      "description": "Boosts the final hit of chain attacks by 45%",
+      "image": "images/elden-ring/talismans/059.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-060",
+      "order": 60,
+      "name": "Axe Talisman",
+      "description": "Boosts charged attacks by 10%",
+      "image": "images/elden-ring/talismans/060.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-061",
+      "order": 61,
+      "name": "Hammer Talisman",
+      "description": "Boosts stamina damage dealt to blocking enemies",
+      "image": "images/elden-ring/talismans/061.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-062",
+      "order": 62,
+      "name": "Spear Talisman",
+      "description": "Boosts counterattacks unique to thrusting weapons by 15%",
+      "image": "images/elden-ring/talismans/062.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-063",
+      "order": 63,
+      "name": "Lance Talisman",
+      "description": "Boosts mounted attacks by 15%",
+      "image": "images/elden-ring/talismans/063.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-064",
+      "order": 64,
+      "name": "Claw Talisman",
+      "description": "Boosts jump attacks by 15%",
+      "image": "images/elden-ring/talismans/064.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-065",
+      "order": 65,
+      "name": "Greatshield Talisman",
+      "description": "Improves overall blocking ability",
+      "image": "images/elden-ring/talismans/065.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-066",
+      "order": 66,
+      "name": "Arrow's Sting Talisman",
+      "description": "Raises attack power of arrows and bolts by 10%",
+      "image": "images/elden-ring/talismans/066.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-067",
+      "order": 67,
+      "name": "Arrow's Reach Talisman",
+      "description": "Increases bow effective range by 65%",
+      "image": "images/elden-ring/talismans/067.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-068",
+      "order": 68,
+      "name": "Graven-School Talisman",
+      "description": "Raises sorcery potency by 4%",
+      "image": "images/elden-ring/talismans/068.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-069",
+      "order": 69,
+      "name": "Graven-Mass Talisman",
+      "description": "Sharply raises sorcery potency by 8%",
+      "image": "images/elden-ring/talismans/069.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-070",
+      "order": 70,
+      "name": "Faithful's Canvas Talisman",
+      "description": "Raises incantation potency by 4%",
+      "image": "images/elden-ring/talismans/070.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-071",
+      "order": 71,
+      "name": "Flock's Canvas Talisman",
+      "description": "Sharply raises incantation potency by 8%",
+      "image": "images/elden-ring/talismans/071.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-072",
+      "order": 72,
+      "name": "Primal Glintstone Blade",
+      "description": "Reduces FP cost of spells by 25%, but lowers max HP by 15%",
+      "image": "images/elden-ring/talismans/072.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-073",
+      "order": 73,
+      "name": "Moon of Nokstella",
+      "description": "Adds 2 extra memory slots for spells",
+      "image": "images/elden-ring/talismans/073.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-074",
+      "order": 74,
+      "name": "Old Lord's Talisman",
+      "description": "Extends the duration of spell effects by 30%",
+      "image": "images/elden-ring/talismans/074.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-075",
+      "order": 75,
+      "name": "Radagon Icon",
+      "description": "Shortens spell casting time",
+      "image": "images/elden-ring/talismans/075.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-076",
+      "order": 76,
+      "name": "Roar Medallion",
+      "description": "Boosts roar and breath attacks by 15%",
+      "image": "images/elden-ring/talismans/076.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-077",
+      "order": 77,
+      "name": "Companion Jar",
+      "description": "Raises the potency of thrown pot items by 20%",
+      "image": "images/elden-ring/talismans/077.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-078",
+      "order": 78,
+      "name": "Perfumer's Talisman",
+      "description": "Raises the potency of perfume items by 20%",
+      "image": "images/elden-ring/talismans/078.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-079",
+      "order": 79,
+      "name": "Carian Filigreed Crest",
+      "description": "Lowers FP cost of skills by 25%",
+      "image": "images/elden-ring/talismans/079.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-080",
+      "order": 80,
+      "name": "Warrior Jar Shard",
+      "description": "Boosts skill attack power by 10%",
+      "image": "images/elden-ring/talismans/080.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-081",
+      "order": 81,
+      "name": "Shard of Alexander",
+      "description": "Sharply boosts skill attack power by 15%",
+      "image": "images/elden-ring/talismans/081.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-082",
+      "order": 82,
+      "name": "Godfrey Icon",
+      "description": "Boosts charged spells and charged skills by 15%",
+      "image": "images/elden-ring/talismans/082.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-083",
+      "order": 83,
+      "name": "Bull-Goat's Talisman",
+      "description": "Raises Poise by 33%",
+      "image": "images/elden-ring/talismans/083.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-084",
+      "order": 84,
+      "name": "Blue Dancer Charm",
+      "description": "Raises attack power the lighter the equip load",
+      "image": "images/elden-ring/talismans/084.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-085",
+      "order": 85,
+      "name": "Magic Scorpion Charm",
+      "description": "Raises magic damage by 12%, but increases physical damage taken by 10%",
+      "image": "images/elden-ring/talismans/085.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-086",
+      "order": 86,
+      "name": "Fire Scorpion Charm",
+      "description": "Raises fire damage by 12%, but increases physical damage taken by 10%",
+      "image": "images/elden-ring/talismans/086.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-087",
+      "order": 87,
+      "name": "Lightning Scorpion Charm",
+      "description": "Raises lightning damage by 12%, but increases physical damage taken by 10%",
+      "image": "images/elden-ring/talismans/087.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-088",
+      "order": 88,
+      "name": "Sacred Scorpion Charm",
+      "description": "Raises holy damage by 12%, but increases physical damage taken by 10%",
+      "image": "images/elden-ring/talismans/088.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-089",
+      "order": 89,
+      "name": "Crucible Scale Talisman",
+      "description": "Reduces critical hit damage taken by 30%",
+      "image": "images/elden-ring/talismans/089.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-090",
+      "order": 90,
+      "name": "Crucible Feather Talisman",
+      "description": "Adds extra invincibility frames to dodge rolls, but increases damage taken by 30%",
+      "image": "images/elden-ring/talismans/090.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-091",
+      "order": 91,
+      "name": "Crucible Knot Talisman",
+      "description": "Reduces headshot damage and stagger taken by 33%",
+      "image": "images/elden-ring/talismans/091.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-092",
+      "order": 92,
+      "name": "Red-Feathered Branchsword",
+      "description": "Raises attack power by 20% when HP is below 20%",
+      "image": "images/elden-ring/talismans/092.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-093",
+      "order": 93,
+      "name": "Blue-Feathered Branchsword",
+      "description": "Reduces damage taken by 50% when HP is below 20%",
+      "image": "images/elden-ring/talismans/093.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-094",
+      "order": 94,
+      "name": "Ritual Sword Talisman",
+      "description": "Raises attack power by 10% while HP is full",
+      "image": "images/elden-ring/talismans/094.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-095",
+      "order": 95,
+      "name": "Ritual Shield Talisman",
+      "description": "Reduces damage taken by 30% while HP is full",
+      "image": "images/elden-ring/talismans/095.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-096",
+      "order": 96,
+      "name": "Assassin's Crimson Dagger",
+      "description": "Critical hits restore 10% plus 85 HP",
+      "image": "images/elden-ring/talismans/096.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-097",
+      "order": 97,
+      "name": "Assassin's Cerulean Dagger",
+      "description": "Critical hits restore 15 FP",
+      "image": "images/elden-ring/talismans/097.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-098",
+      "order": 98,
+      "name": "Winged Sword Insignia",
+      "description": "Raises attack power with consecutive attacks, scaling from 3% to 5% to 10%",
+      "image": "images/elden-ring/talismans/098.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-099",
+      "order": 99,
+      "name": "Rotten Winged Sword Insignia",
+      "description": "Sharply raises attack power with consecutive attacks, scaling from 6% to 8% to 13%",
+      "image": "images/elden-ring/talismans/099.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-100",
+      "order": 100,
+      "name": "Millicent's Prosthesis",
+      "description": "Raises Dexterity by 5 and boosts attack power with consecutive attacks, scaling from 4% to 6% to 11%",
+      "image": "images/elden-ring/talismans/100.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-101",
+      "order": 101,
+      "name": "Godskin Swaddling Cloth",
+      "description": "Consecutive attacks restore 3% plus 30 HP",
+      "image": "images/elden-ring/talismans/101.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-102",
+      "order": 102,
+      "name": "Kindred of Rot's Exultation",
+      "description": "Nearby poison or scarlet rot buildup raises attack power by 20%",
+      "image": "images/elden-ring/talismans/102.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-103",
+      "order": 103,
+      "name": "Lord of Blood's Exultation",
+      "description": "Nearby blood loss buildup raises attack power by 20%",
+      "image": "images/elden-ring/talismans/103.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-104",
+      "order": 104,
+      "name": "Taker's Cameo",
+      "description": "Restores 3% plus 30 HP upon defeating an enemy",
+      "image": "images/elden-ring/talismans/104.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-105",
+      "order": 105,
+      "name": "Ancestral Spirit's Horn",
+      "description": "Restores 3 FP upon defeating an enemy",
+      "image": "images/elden-ring/talismans/105.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-106",
+      "order": 106,
+      "name": "Gold Scarab",
+      "description": "Increases runes gained from defeated enemies by 20%",
+      "image": "images/elden-ring/talismans/106.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-107",
+      "order": 107,
+      "name": "Silver Scarab",
+      "description": "Raises item discovery by 75",
+      "image": "images/elden-ring/talismans/107.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-108",
+      "order": 108,
+      "name": "Crepus's Vial",
+      "description": "Silences all sound made while moving",
+      "image": "images/elden-ring/talismans/108.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-109",
+      "order": 109,
+      "name": "Concealing Veil",
+      "description": "Conceals the wearer from enemies while crouching",
+      "image": "images/elden-ring/talismans/109.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-110",
+      "order": 110,
+      "name": "Longtail Cat Talisman",
+      "description": "Grants immunity to fall damage that would not otherwise be fatal",
+      "image": "images/elden-ring/talismans/110.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-111",
+      "order": 111,
+      "name": "Furled Finger's Trick-Mirror",
+      "description": "Makes the wearer appear as a Host of Fingers to other players",
+      "image": "images/elden-ring/talismans/111.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-112",
+      "order": 112,
+      "name": "Host's Trick-Mirror",
+      "description": "Makes the wearer appear as a cooperator to other players",
+      "image": "images/elden-ring/talismans/112.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-113",
+      "order": 113,
+      "name": "Shabriri's Woe",
+      "description": "Continuously draws enemy aggression toward the wearer",
+      "image": "images/elden-ring/talismans/113.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-114",
+      "order": 114,
+      "name": "Daedicar's Woe",
+      "description": "Doubles damage taken",
+      "image": "images/elden-ring/talismans/114.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-115",
+      "order": 115,
+      "name": "Sacrificial Twig",
+      "description": "Prevents rune loss on death, being consumed itself instead",
+      "image": "images/elden-ring/talismans/115.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-116",
+      "order": 116,
+      "name": "Entwining Umbilical Cord",
+      "description": "Alters the demeanor of the wearer's actions (not obtainable in normal play)",
+      "image": "images/elden-ring/talismans/116.png",
+      "dlc": false
+    },
+    {
+      "id": "er-tal-117",
+      "order": 117,
+      "name": "Aged One's Exultation",
+      "description": "Nearby madness buildup raises attack power by 20% for 30 seconds",
+      "image": "images/elden-ring/talismans/117.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-118",
+      "order": 118,
+      "name": "Ailment Talisman",
+      "description": "Sharply boosts resistance stats for a short time after a status effect lands on the wearer",
+      "image": "images/elden-ring/talismans/118.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-119",
+      "order": 119,
+      "name": "Arrow's Soaring Sting Talisman",
+      "description": "Increases bow effective range by 50% and raises arrow/bolt attack power by 8%",
+      "image": "images/elden-ring/talismans/119.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-120",
+      "order": 120,
+      "name": "Beloved Stardust",
+      "description": "Sharply shortens spell casting time, but increases damage taken",
+      "image": "images/elden-ring/talismans/120.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-121",
+      "order": 121,
+      "name": "Blade of Mercy",
+      "description": "Raises attack power by 20% for 20 seconds after landing a critical hit",
+      "image": "images/elden-ring/talismans/121.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-122",
+      "order": 122,
+      "name": "Blessed Blue Dew Talisman",
+      "description": "Slowly regenerates FP over time",
+      "image": "images/elden-ring/talismans/122.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-123",
+      "order": 123,
+      "name": "Boltdrake Talisman +3",
+      "description": "Improves lightning damage negation by 22%",
+      "image": "images/elden-ring/talismans/123.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-124",
+      "order": 124,
+      "name": "Cerulean Seed Talisman +1",
+      "description": "Improves FP recovered from the Flask of Cerulean Tears by 30%",
+      "image": "images/elden-ring/talismans/124.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-125",
+      "order": 125,
+      "name": "Clarifying Horn Charm +2",
+      "description": "Raises Focus by 230",
+      "image": "images/elden-ring/talismans/125.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-126",
+      "order": 126,
+      "name": "Crimson Amber Medallion +3",
+      "description": "Increases max HP by 10%",
+      "image": "images/elden-ring/talismans/126.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-127",
+      "order": 127,
+      "name": "Cerulean Amber Medallion +3",
+      "description": "Increases max FP by 12.5%",
+      "image": "images/elden-ring/talismans/127.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-128",
+      "order": 128,
+      "name": "Crimson Seed Talisman +1",
+      "description": "Improves HP recovered from the Flask of Crimson Tears by 30%",
+      "image": "images/elden-ring/talismans/128.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-129",
+      "order": 129,
+      "name": "Crusade Insignia",
+      "description": "Raises attack power by 15% for 20 seconds after defeating an enemy",
+      "image": "images/elden-ring/talismans/129.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-130",
+      "order": 130,
+      "name": "Dried Bouquet",
+      "description": "Raises attack power by 15% for 20 seconds when a summoned spirit ash dies",
+      "image": "images/elden-ring/talismans/130.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-131",
+      "order": 131,
+      "name": "Enraged Divine Beast",
+      "description": "Raises storm attack damage by 10%",
+      "image": "images/elden-ring/talismans/131.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-132",
+      "order": 132,
+      "name": "Fine Crucible Feather Talisman",
+      "description": "Improves backstepping, but increases damage taken by 15%",
+      "image": "images/elden-ring/talismans/132.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-133",
+      "order": 133,
+      "name": "Flamedrake Talisman +3",
+      "description": "Improves fire damage negation by 22%",
+      "image": "images/elden-ring/talismans/133.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-134",
+      "order": 134,
+      "name": "Golden Braid",
+      "description": "Improves holy damage negation by 22%",
+      "image": "images/elden-ring/talismans/134.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-135",
+      "order": 135,
+      "name": "Immunizing Horn Charm +2",
+      "description": "Raises Immunity by 180",
+      "image": "images/elden-ring/talismans/135.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-136",
+      "order": 136,
+      "name": "Lacerating Crossed-Tree",
+      "description": "Boosts dash attacks by 15% in PvE and 7.5% in PvP",
+      "image": "images/elden-ring/talismans/136.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-137",
+      "order": 137,
+      "name": "Mottled Necklace +2",
+      "description": "Raises Immunity, Robustness, and Focus by 100",
+      "image": "images/elden-ring/talismans/137.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-138",
+      "order": 138,
+      "name": "Outer God Heirloom",
+      "description": "Raises Arcane by 5",
+      "image": "images/elden-ring/talismans/138.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-139",
+      "order": 139,
+      "name": "Pearl Shield Talisman",
+      "description": "Improves negation of all non-physical damage by 20% while guarding",
+      "image": "images/elden-ring/talismans/139.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-140",
+      "order": 140,
+      "name": "Pearldrake Talisman +3",
+      "description": "Improves negation of all elemental damage types by 11%",
+      "image": "images/elden-ring/talismans/140.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-141",
+      "order": 141,
+      "name": "Rellana's Cameo",
+      "description": "Boosts attacks by 45% after holding the same stance for 1 second",
+      "image": "images/elden-ring/talismans/141.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-142",
+      "order": 142,
+      "name": "Retaliatory Crossed-Tree",
+      "description": "Boosts attacks made right after rolling or backstepping by 17%",
+      "image": "images/elden-ring/talismans/142.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-143",
+      "order": 143,
+      "name": "Sharpshot Talisman",
+      "description": "Raises attack power of precision-aimed shots by 12%",
+      "image": "images/elden-ring/talismans/143.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-144",
+      "order": 144,
+      "name": "Shattered Stone Talisman",
+      "description": "Raises the potency of kicking and stomping skills by 10%",
+      "image": "images/elden-ring/talismans/144.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-145",
+      "order": 145,
+      "name": "Smithing Talisman",
+      "description": "Boosts weapon-throwing attacks by 10%",
+      "image": "images/elden-ring/talismans/145.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-146",
+      "order": 146,
+      "name": "Spelldrake Talisman +3",
+      "description": "Improves magic damage negation by 22%",
+      "image": "images/elden-ring/talismans/146.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-147",
+      "order": 147,
+      "name": "St. Trina's Smile",
+      "description": "Nearby sleep buildup raises attack power by 20% for 30 seconds",
+      "image": "images/elden-ring/talismans/147.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-148",
+      "order": 148,
+      "name": "Stalwart Horn Charm +2",
+      "description": "Sharply raises Robustness by 180",
+      "image": "images/elden-ring/talismans/148.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-149",
+      "order": 149,
+      "name": "Talisman of All Crucibles",
+      "description": "Grants the effects of every crucible talisman, but increases damage taken by 45%",
+      "image": "images/elden-ring/talismans/149.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-150",
+      "order": 150,
+      "name": "Talisman of Lord's Bestowal",
+      "description": "Raises Poise by 54% after drinking from a flask of tears",
+      "image": "images/elden-ring/talismans/150.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-151",
+      "order": 151,
+      "name": "Talisman of the Dread",
+      "description": "Raises the potency of magma-based attacks by 15%",
+      "image": "images/elden-ring/talismans/151.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-152",
+      "order": 152,
+      "name": "Two-Handed Sword Talisman",
+      "description": "Boosts two-handed weapon attacks by 15%",
+      "image": "images/elden-ring/talismans/152.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-153",
+      "order": 153,
+      "name": "Two-Headed Turtle Talisman",
+      "description": "Sharply speeds up stamina regeneration by about 22.2%",
+      "image": "images/elden-ring/talismans/153.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-154",
+      "order": 154,
+      "name": "Verdigris Discus",
+      "description": "Reduces damage taken by 10% while heavily loaded, and by 20% while overloaded",
+      "image": "images/elden-ring/talismans/154.png",
+      "dlc": true
+    },
+    {
+      "id": "er-tal-155",
+      "order": 155,
+      "name": "Viridian Amber Medallion +3",
+      "description": "Increases max stamina by 17%",
+      "image": "images/elden-ring/talismans/155.png",
+      "dlc": true
+    }
+  ]
+}
